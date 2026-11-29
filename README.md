@@ -60,7 +60,7 @@ Mazar-e-Sharif, Afghanistan
 
 ## 🚀 Live Demo
 
-[Coming soon.](https://arezozargar.github.io/Noura-Nails/)
+(https://arezozargar.github.io/Noura-Nails/)
 
 ## 📌 Note
 
