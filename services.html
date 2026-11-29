@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noura Nails - Professional nail design and beauty services for women in Mazar-e-Sharif, Afghanistan.">
+    <title>Services | Noura Nails</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo">Noura Nails</a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-button">Book Appointment</a>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span> <span class="theme-label">Dark mode</span></button>
+        </nav>
+    </header>
+    <main>        <section class="services page-section" id="services">
+            <div class="section-heading">
+                <p class="section-subtitle">WHAT WE OFFER</p><h1>Our Nail Services</h1>
+                <p>Beautiful nail care and designs to match your style and personality. Select a service card to view more details.</p>
+            </div>
+            <div class="services-container">
+                <article class="service-card" data-service="manicure"><img src="images/nail 02.jpg" alt="Professional manicure and nail care service"><h3>Manicure</h3><p>Give your hands a fresh and elegant look with our manicure service. We shape and refresh your nails for a neat, polished finish.</p></article>
+                <article class="service-card" data-service="gel-nails"><img src="images/nail 01.jpg" alt="Beautiful glossy gel nail polish design"><h3>Gel Nails</h3><p>Enjoy beautiful and glossy nails with stylish gel colors. Choose a shade that suits your look and personal style.</p></article>
+                <article class="service-card" data-service="nail-art"><img src="images/nail 06.jpg" alt="Creative floral nail art with delicate details"><h3>Nail Art</h3><p>Express your style with creative and personalized nail designs, delicate details, and colors chosen to match your idea.</p></article>
+            </div>
+            <div class="page-cta"><a href="contact.html" class="hero-button">Book an Appointment</a></div>
+        </section>
+        <div class="modal" id="service-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" hidden>
+            <div class="modal-backdrop" data-close-modal></div><div class="modal-panel" role="document">
+                <button class="modal-close" type="button" aria-label="Close service details" data-close-modal>&times;</button>
+                <p class="section-subtitle">SERVICE DETAILS</p><h2 id="modal-title"></h2><p id="modal-description"></p>
+                <a href="contact.html" class="hero-button modal-book">Book this service</a>
+            </div>
+        </div>    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="index.html" class="footer-logo">Noura Nails</a>
+            <p>Nail Design &amp; Beauty Studio</p>
+            <p>Mazar-e-Sharif, Afghanistan</p>
+            <p class="copyright">&copy; 2026 Noura Nails. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

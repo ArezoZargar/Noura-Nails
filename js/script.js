@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
         themeButton.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
         if (themeLabel) themeLabel.textContent = isDark ? 'Light mode' : 'Dark mode';
         const icon = themeButton.querySelector('[aria-hidden="true"]');
-        if (icon) icon.textContent = isDark ? '☀' : '☾';
+        if (icon) icon.textContent = isDark ? "☀" : "☾";
     }
 
     let savedTheme = 'light';
@@ -124,11 +124,13 @@ document.addEventListener('DOMContentLoaded', () => {
             feedback.hidden = true;
             feedback.textContent = '';
 
-            const name = nameInput.value.trim();
+            const name = nameInput ? nameInput.value.trim() : '';
             const email = emailInput ? emailInput.value.trim() : '';
-            const phone = phoneInput.value.trim();
-            const service = serviceInput.value;
+            const phone = phoneInput ? phoneInput.value.trim() : '';
+            const service = serviceInput ? serviceInput.value : '';
             const phoneDigits = phone.replace(/\D/g, '');
+
+            if (!nameInput || !phoneInput || !serviceInput) return;
 
             if (name.length < 2) {
                 feedback.textContent = 'Please enter a name with at least 2 characters.';
@@ -207,7 +209,8 @@ document.addEventListener('DOMContentLoaded', () => {
             serviceModal.hidden = false;
             serviceModal.setAttribute('aria-hidden', 'false');
             document.body.classList.add('modal-open');
-            serviceModal.querySelector('.modal-close').focus();
+            const closeButton = serviceModal.querySelector('.modal-close');
+            if (closeButton) closeButton.focus();
         }
 
         document.querySelectorAll('.service-card').forEach((card) => {
@@ -228,7 +231,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         closeButtons.forEach((button) => button.addEventListener('click', closeServiceModal));
-        serviceModal.querySelector('.modal-book').addEventListener('click', closeServiceModal);
+        const bookLink = serviceModal.querySelector('.modal-book');
+        if (bookLink) bookLink.addEventListener('click', closeServiceModal);
         document.addEventListener('keydown', (event) => {
             if (!serviceModal.hidden && event.key === 'Escape') closeServiceModal();
         });
@@ -263,3 +267,4 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+

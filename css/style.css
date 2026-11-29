@@ -394,3 +394,9 @@ body.dark-mode .filter-button.is-active { color: #fff; background: var(--color-r
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Multi-page section spacing and responsive call to action */
+.page-section { min-height: 62vh; }
+.page-cta { margin-top: 2.25rem; text-align: center; }
+.page-section .section-heading h1,
+.page-section .about-content h1 { margin: 0 0 .8rem; font-family: var(--font-heading); font-size: clamp(2.2rem, 4vw, 3.1rem); line-height: 1.15; letter-spacing: -.035em; }
